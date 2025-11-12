@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SmartPage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">SmartPage</h1>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="menuBtn" class="menu-btn">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h2>Simple. Clean. Responsive.</h2>
+        <p>SmartPage — a lightweight responsive demo built with HTML, CSS & JavaScript.</p>
+        <a class="btn" href="#about">Learn more</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h3>About SmartPage</h3>
+      <p>This project demonstrates a basic modern layout with navigation, sections and a contact form placeholder.</p>
+    </section>
+
+    <section id="services" class="section container">
+      <h3>Services</h3>
+      <ul class="services">
+        <li>Responsive layouts</li>
+        <li>Clean UI</li>
+        <li>Interactive elements</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section container">
+      <h3>Contact</h3>
+      <form id="contactForm" class="contact-form" onsubmit="return false;">
+        <input type="text" id="name" placeholder="Your name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <textarea id="msg" placeholder="Message" rows="4"></textarea>
+        <button id="sendBtn" class="btn">Send</button>
+      </form>
+      <p id="formStatus" class="status"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 SmartPage Project</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
